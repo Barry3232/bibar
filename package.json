@@ -1,0 +1,23 @@
+{
+  "name": "bibar",
+  "version": "1.0.0",
+  "description": "A modern sneaker shopping app designed to showcase footwear in an interactive and visually engaging way. Browse featured sneakers through smooth animations, save your favorites, and manage your cart with ease. Built with a focus on clean design, fluid transitions, and an intuitive user experience.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Barry3232/bibar.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Barry3232/bibar/issues"
+  },
+  "homepage": "https://github.com/Barry3232/bibar#readme"
+}

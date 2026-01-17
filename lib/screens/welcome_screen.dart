@@ -30,7 +30,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
 
     _pageController = PageController(viewportFraction: 0.8);
 
-    _timer = Timer.periodic(const Duration(seconds: 3), (timer) {
+    _timer = Timer.periodic(const Duration(seconds: 2), (timer) {
       if (!mounted || !_pageController.hasClients) return;
 
       currentPage++;
@@ -46,7 +46,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
       );
     });
 
-    Future.delayed(const Duration(seconds: 8), () {
+    Future.delayed(const Duration(seconds: 10), () {
       if (!mounted) return;
       Navigator.pushReplacement(
         context,
