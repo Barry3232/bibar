@@ -35,7 +35,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
         }),
       );
 
-      if (response.statusCode == 200 || response.statusCode == 201) {
+      if (response.statusCode == 201 || response.statusCode == 201) {
         _scaffoldMessengerKey.currentState!.showSnackBar(
           const SnackBar(content: Text('Registration successful')),
         );
@@ -220,7 +220,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                     children: [
                       CircleAvatar(
-                        backgroundImage: AssetImage('assets/images/goggle.png'),
+                        backgroundImage: AssetImage('assets/images/Google logo.jpg'),
                         maxRadius: 30,
                         backgroundColor: Colors.white,
 
@@ -232,7 +232,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
                       ),
                       CircleAvatar(
-                        backgroundImage: AssetImage('assets/images/twitter.png'),
+                        backgroundImage: AssetImage('assets/images/Twitter logo.jpg'),
                         maxRadius: 30,
                         backgroundColor: Colors.white,
 
